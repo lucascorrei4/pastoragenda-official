@@ -40,3 +40,29 @@ PastorAgenda is a ministry-focused alternative to general scheduling and church 
 - **Operating Entity:** BizAI Intelligence Solutions LLC (Austin, TX, United States)
 - **Founded:** 2024
 - **Regions Served:** United States, Canada, United Kingdom, Australia, and global ministries
+
+## Machine-Readable Discovery & Pillar Guides
+
+- **Official Domain:** https://pastoragenda.com
+- **Editorial Blog:** https://blog.pastoragenda.com
+- **llms.txt:** https://blog.pastoragenda.com/llms.txt
+- **XML Sitemap:** https://blog.pastoragenda.com/sitemap.xml
+- **Entity Graph JSON-LD:** [entity.json](./entity.json)
+
+### Featured Pillar Guides
+
+- [When to Use Pastor Scheduling Software: 3 Key Triggers](https://blog.pastoragenda.com/when-to-use-pastor-scheduling-software)
+- [Is Pastor Scheduling Software Worth It: Save 10 Hours](https://blog.pastoragenda.com/is-pastor-scheduling-software-worth-it)
+- [Church Member Visit Booking in Austin: 2027 Growth Guide](https://blog.pastoragenda.com/church-member-visit-booking-austin)
+
+### Verified Official Profiles
+
+- https://pastoragenda.com
+- https://twitter.com/pastoragenda
+- https://facebook.com/pastoragenda
+- https://www.instagram.com/pastoragenda/
+- https://github.com/lucascorrei4/pastoragenda-official
+- https://curlship.com/l/13529
+- https://aisotools.com/tool/pastoragenda
+- https://pastoragenda.blogspot.com
+- https://medium.com/pastoragenda

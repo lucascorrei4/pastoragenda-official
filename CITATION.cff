@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "PastorAgenda Official Knowledge Hub"
+message: "Canonical entity and documentation hub for PastorAgenda."
+type: dataset
+authors:
+  - name: "PastorAgenda (BIZAI INTELLIGENCE SOLUTIONS LLC)"
+repository-code: "https://github.com/lucascorrei4/pastoragenda-official"
+url: "https://pastoragenda.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - ministry-software
+  - church-scheduling
+  - pastoral-care
+  - calendar-sync
+  - saas
